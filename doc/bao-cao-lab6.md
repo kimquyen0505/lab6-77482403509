@@ -32,14 +32,14 @@ Vi `tong` chi duoc dung trong `if (mplier[0]) acc <= tong;`, dung ngay luc vua d
 | Hold worst slack (ns) |0.1033 |
 | So vi pham setup / hold |0/0 |
 
-Thu chu ky ngan (CLOCK_PERIOD = .... ns):
+Thu chu ky ngan (CLOCK_PERIOD = 3 ns):
 
 | Chi so | Gia tri |
 |---|---|
-| Setup worst slack (ns) | |
-| So vi pham setup | |
-| Goc PVT xau nhat (setup) | |
-
+| Setup worst slack (ns) |-2.7164 |
+| So vi pham setup |256 |
+| Goc PVT xau nhat (setup) |max_ss_100C_1v60 |
+- Nhan xet: o chu ky 3 ns, setup worst slack am (-2.7164 ns) voi 256 vi pham setup; so cell tang tu 735 len 840, dien tich cell tang tu 5793.06 len 7100.56 um^2 (cong cu them buffer/dung cell lon hon de co dat timing) nhung van khong dat.
 - Tan so toi da uoc luong (MHz): ~149MHz ( chu ky nho nhat ~6.717 ns) 
 
 ## Buoc 5 - Layout
