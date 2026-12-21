@@ -1,0 +1,7 @@
+{
+    "DESIGN_NAME": "mul16",
+    "VERILOG_FILES": ["dir::rtl/mul18.sv"],
+    "CLOCK_PORT": "clk',
+    "CLOCK_PERIOD": 20
+}
+
